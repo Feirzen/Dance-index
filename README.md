@@ -2,7 +2,7 @@
 
 Every Just Dance song (Just Dance 1 through 2026 Edition, plus Michael Jackson: The Experience, Kids, Disney Party, Greatest Hits, the Japan-only Wii/Wii U games and Yo-kai Watch Dance), searchable, with the game each one is in.
 
-Live: https://feirzen.github.io/dance-index/
+Live: https://feirzen.github.io/Dance-index/
 
 - `data/games/*.json`: one tracklist per game (from Wikipedia and the Just Dance Wiki).
 - `scripts/build_data.py`: merges them into `data/songs.json` and sets the fan-favorite ranking.
