@@ -1,0 +1,532 @@
+[
+ {
+  "title": "California Gurls",
+  "artist": "Katy Perry feat. Snoop Dogg",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Take On Me",
+  "artist": "a-ha",
+  "game": "Just Dance 3",
+  "songYear": 1985,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Pump It",
+  "artist": "The Black Eyed Peas",
+  "game": "Just Dance 3",
+  "songYear": 2006,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Hip-Hop",
+  "note": ""
+ },
+ {
+  "title": "Lollipop",
+  "artist": "MIKA",
+  "game": "Just Dance 3",
+  "songYear": 2007,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Promiscuous",
+  "artist": "Nelly Furtado feat. Timbaland",
+  "game": "Just Dance 3",
+  "songYear": 2006,
+  "players": "Duet",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Baby One More Time",
+  "artist": "Britney Spears",
+  "game": "Just Dance 3",
+  "songYear": 1998,
+  "players": "Dance Crew",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": "Covered by The Girly Team"
+ },
+ {
+  "title": "Price Tag",
+  "artist": "Jessie J feat. B.o.B.",
+  "game": "Just Dance 3",
+  "songYear": 2011,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "I Don't Feel Like Dancin'",
+  "artist": "Scissor Sisters",
+  "game": "Just Dance 3",
+  "songYear": 2006,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Marcia Baila",
+  "artist": "Les Rita Mitsouko",
+  "game": "Just Dance 3",
+  "songYear": 1984,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": "PAL only"
+ },
+ {
+  "title": "Barbra Streisand",
+  "artist": "Duck Sauce",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "Venus",
+  "artist": "Bananarama",
+  "game": "Just Dance 3",
+  "songYear": 1986,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "No Limit",
+  "artist": "2 Unlimited",
+  "game": "Just Dance 3",
+  "songYear": 1993,
+  "players": "Duet",
+  "difficulty": "Medium",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "Dynamite",
+  "artist": "Taio Cruz",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Dance Crew",
+  "difficulty": "Easy",
+  "genre": "Pop",
+  "note": "Difficulty is Medium on Xbox 360 (Easy on Wii/PS3)"
+ },
+ {
+  "title": "Teenage Dream",
+  "artist": "Katy Perry",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": "Best Buy exclusive"
+ },
+ {
+  "title": "Only Girl (In The World)",
+  "artist": "Rihanna",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": "Target/Zellers exclusive"
+ },
+ {
+  "title": "Forget You",
+  "artist": "CeeLo Green",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "R&B",
+  "note": ""
+ },
+ {
+  "title": "Jump (For My Love)",
+  "artist": "Girls Aloud",
+  "game": "Just Dance 3",
+  "songYear": 2003,
+  "players": "Duet",
+  "difficulty": "Hard",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Gonna Make You Sweat (Everybody Dance Now)",
+  "artist": "C+C Music Factory feat. Freedom Williams",
+  "game": "Just Dance 3",
+  "songYear": 1990,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Electronic",
+  "note": "Covered by Sweat Invaders"
+ },
+ {
+  "title": "What You Waiting For?",
+  "artist": "Gwen Stefani",
+  "game": "Just Dance 3",
+  "songYear": 2004,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Crazy Little Thing Called Love",
+  "artist": "Queen",
+  "game": "Just Dance 3",
+  "songYear": 1979,
+  "players": "Duet",
+  "difficulty": "Hard",
+  "genre": "Rock",
+  "note": ""
+ },
+ {
+  "title": "Think",
+  "artist": "Aretha Franklin",
+  "game": "Just Dance 3",
+  "songYear": 1968,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Oldies",
+  "note": "Covered by The London Theatre Orchestra & Cast"
+ },
+ {
+  "title": "Boogie Wonderland",
+  "artist": "Earth, Wind & Fire feat. The Emotions",
+  "game": "Just Dance 3",
+  "songYear": 1979,
+  "players": "Dance Crew",
+  "difficulty": "Medium",
+  "genre": "Disco & Funk",
+  "note": "Covered by Groove Century"
+ },
+ {
+  "title": "Hey Boy Hey Girl",
+  "artist": "The Chemical Brothers",
+  "game": "Just Dance 3",
+  "songYear": 1999,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "E.T.",
+  "artist": "Katy Perry",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Pop",
+  "note": "Best Buy exclusive"
+ },
+ {
+  "title": "Boom",
+  "artist": "MC Magico and Alex Wilson",
+  "game": "Just Dance 3",
+  "songYear": 2005,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Latin",
+  "note": "Covered by Reggaeton Storm"
+ },
+ {
+  "title": "Da Funk",
+  "artist": "Daft Punk",
+  "game": "Just Dance 3",
+  "songYear": 1995,
+  "players": "Duet",
+  "difficulty": "Medium",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "I Feel Love",
+  "artist": "Donna Summer",
+  "game": "Just Dance 3",
+  "songYear": 1977,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Disco & Funk",
+  "note": ""
+ },
+ {
+  "title": "Dance All Nite",
+  "artist": "Anja",
+  "game": "Just Dance 3",
+  "songYear": 2011,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "Spectronizer",
+  "artist": "Sentai Express",
+  "game": "Just Dance 3",
+  "songYear": 2011,
+  "players": "Dance Crew",
+  "difficulty": "Medium",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "Party Rock Anthem",
+  "artist": "LMFAO feat. Lauren Bennett and GoonRock",
+  "game": "Just Dance 3",
+  "songYear": 2011,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Electronic",
+  "note": ""
+ },
+ {
+  "title": "Are You Gonna Go My Way",
+  "artist": "Lenny Kravitz",
+  "game": "Just Dance 3",
+  "songYear": 1993,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Rock",
+  "note": ""
+ },
+ {
+  "title": "Land of 1000 Dances",
+  "artist": "Wilson Pickett",
+  "game": "Just Dance 3",
+  "songYear": 1966,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Oldies",
+  "note": ""
+ },
+ {
+  "title": "She's Got Me Dancing",
+  "artist": "Tommy Sparks",
+  "game": "Just Dance 3",
+  "songYear": 2009,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Jamaican Dance",
+  "artist": "Konshens",
+  "game": "Just Dance 3",
+  "songYear": 2011,
+  "players": null,
+  "difficulty": "Easy",
+  "genre": "Reggae",
+  "note": "Platform-exclusive (tagged Xbox 360 on Fandom; source ambiguous); mode unclear"
+ },
+ {
+  "title": "Let's Go to the Mall",
+  "artist": "Robin Sparkles",
+  "game": "Just Dance 3",
+  "songYear": 2006,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Night Boat to Cairo",
+  "artist": "Madness",
+  "game": "Just Dance 3",
+  "songYear": 1979,
+  "players": "Dance Crew",
+  "difficulty": "Easy",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "I'm So Excited",
+  "artist": "The Pointer Sisters",
+  "game": "Just Dance 3",
+  "songYear": 1982,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Disco & Funk",
+  "note": ""
+ },
+ {
+  "title": "Video Killed the Radio Star",
+  "artist": "The Buggles",
+  "game": "Just Dance 3",
+  "songYear": 1979,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Pop",
+  "note": ""
+ },
+ {
+  "title": "Kurio ko uddah le jana",
+  "artist": "Bollywood Rainbow",
+  "game": "Just Dance 3",
+  "songYear": 1994,
+  "players": "Duet",
+  "difficulty": "Hard",
+  "genre": "Bollywood",
+  "note": "Original by Lata Mangeshkar and S. P. Balasubrahmanyam; possible PS3 tag on Fandom, unverified"
+ },
+ {
+  "title": "Giddy on Up (Giddy on Out)",
+  "artist": "Laura Bell Bundy",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Country",
+  "note": ""
+ },
+ {
+  "title": "I Was Made for Lovin' You",
+  "artist": "Kiss",
+  "game": "Just Dance 3",
+  "songYear": 1979,
+  "players": "Dance Crew",
+  "difficulty": "Easy",
+  "genre": "Rock",
+  "note": ""
+ },
+ {
+  "title": "Tightrope (Solo Version)",
+  "artist": "Janelle Monae",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "R&B",
+  "note": ""
+ },
+ {
+  "title": "Airplanes",
+  "artist": "B.o.B feat. Hayley Williams",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Hip-Hop",
+  "note": "Target/Zellers exclusive"
+ },
+ {
+  "title": "Beautiful Liar",
+  "artist": "Beyonce and Shakira",
+  "game": "Just Dance 3",
+  "songYear": 2007,
+  "players": "Duet",
+  "difficulty": "Hard",
+  "genre": "Pop",
+  "note": "Covered by Countdown Mix Masters"
+ },
+ {
+  "title": "Apache (Jump On It)",
+  "artist": "The Sugarhill Gang",
+  "game": "Just Dance 3",
+  "songYear": 1981,
+  "players": "Solo",
+  "difficulty": "Hard",
+  "genre": "Hip-Hop",
+  "note": ""
+ },
+ {
+  "title": "Pata Pata",
+  "artist": "Miriam Makeba",
+  "game": "Just Dance 3",
+  "songYear": 1967,
+  "players": "Duet",
+  "difficulty": "Easy",
+  "genre": "World",
+  "note": "Covered by African Ladies"
+ },
+ {
+  "title": "Satellite",
+  "artist": "Lena Meyer-Landrut",
+  "game": "Just Dance 3",
+  "songYear": 2010,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Pop",
+  "note": "PAL only"
+ },
+ {
+  "title": "Somethin' Stupid",
+  "artist": "Robbie Williams and Nicole Kidman",
+  "game": "Just Dance 3",
+  "songYear": 2001,
+  "players": "Duet",
+  "difficulty": "Easy",
+  "genre": "Oldies",
+  "note": ""
+ },
+ {
+  "title": "This Is Halloween",
+  "artist": "Danny Elfman",
+  "game": "Just Dance 3",
+  "songYear": 1993,
+  "players": "Dance Crew",
+  "difficulty": "Medium",
+  "genre": "Musical & Film",
+  "note": ""
+ },
+ {
+  "title": "Jambo Mambo",
+  "artist": "Ole Orquesta",
+  "game": "Just Dance 3",
+  "songYear": 1997,
+  "players": "Duet",
+  "difficulty": "Medium",
+  "genre": "Latin",
+  "note": "PS3 exclusive"
+ },
+ {
+  "title": "Baby Don't Stop Now",
+  "artist": "Anja",
+  "game": "Just Dance 3",
+  "songYear": 2011,
+  "players": "Solo",
+  "difficulty": "Medium",
+  "genre": "Electronic",
+  "note": "PS3 exclusive"
+ },
+ {
+  "title": "Twist and Shake It",
+  "artist": "Ben Wheeler and Tara Chinn",
+  "game": "Just Dance 3",
+  "songYear": 2009,
+  "players": "Duet",
+  "difficulty": "Easy",
+  "genre": "Oldies",
+  "note": "Covered by The Girly Team; PS3 exclusive"
+ },
+ {
+  "title": "Soul Searchin'",
+  "artist": "Groove Century",
+  "game": "Just Dance 3",
+  "songYear": 1999,
+  "players": "Solo",
+  "difficulty": "Easy",
+  "genre": "Disco & Funk",
+  "note": "PS3 exclusive"
+ }
+]
