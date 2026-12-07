@@ -582,8 +582,8 @@
   async function boot() {
     try {
       const [data, art] = await Promise.all([
-        fetch('data/songs.json?v=1').then((r) => r.json()),
-        fetch('data/art.json?v=1').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        fetch('data/songs.json?v=2').then((r) => r.json()),
+        fetch('data/art.json?v=2').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
       ART = art || {};
       GAMES = data.games.map((g, i) => ({ ...g, order: i }));
