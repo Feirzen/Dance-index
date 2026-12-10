@@ -55,7 +55,7 @@
   hint.className = 'tv-hint'; hint.setAttribute('aria-hidden', 'true');
   function paintHint(pad) {
     hint.innerHTML = pad ? '<span><b>✥</b>move</span><span><b>A</b>open</span><span><b>B</b>back</span>'
-      : '<span><b>↑↓←→</b>move</span><span><b>Enter</b>open</span><span><b>⌫</b>back</span>';
+      : '<span><b>↑↓←→</b>move</span><span><b>Enter</b>open</span><span><b>Esc</b>back</span>';
   }
   paintHint(false);
   document.body.append(hint);
@@ -155,6 +155,16 @@
     }
     if (e.key === 'Backspace' && !inText) { e.preventDefault(); back(); }
   });
+
+  // Escape also goes back (a keyboard or remote's usual back key). Checked in the capture phase, before any
+  // sheet's own Escape handler runs, so an open sheet just closes and the page stays put.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !e.isTrusted || e.altKey || e.ctrlKey || e.metaKey) return;
+    const t = e.target;
+    if (t && t.matches && t.matches('input, textarea, select')) return;
+    if (openSheet()) return;
+    e.preventDefault(); back();
+  }, true);
 
   // When the page redraws (a filter chip, a tab), the focused button gets replaced.
   // Put the focus ring back on the same button, or the first song, so it never disappears.
