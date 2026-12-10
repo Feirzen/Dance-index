@@ -1,0 +1,18 @@
+/* Request-a-song sheet: uses each page's own colors */
+.req-sheet { z-index: 41; }
+.req-scrim { z-index: 40; }
+.req-head { display: flex; gap: 12px; align-items: center; }
+.req-head h2 { margin: 0; font-size: 24px; }
+.req-ico { width: 52px; height: 52px; flex: none; border-radius: 16px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); }
+.req-ico svg { width: 28px; height: 28px; }
+#reqForm { display: grid; gap: 12px; }
+.req-rooms { display: flex; gap: 6px; flex-wrap: wrap; }
+.req-field { display: grid; gap: 5px; font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: .3px; }
+.req-field input { height: 48px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; font-size: 16px; font-weight: 500; padding: 0 14px; outline: none; }
+.req-field input:focus { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); }
+.req-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.req-msg { margin: 0; min-height: 18px; font-size: 14px; font-weight: 600; }
+.req-msg.good { color: var(--found); }
+.req-msg.bad { color: var(--accent); }
+.req-inline { margin-top: 12px; }
+#reqBtn svg { width: 21px; height: 21px; }
