@@ -70,6 +70,8 @@ html.tv .tv-hint { display: flex; }
 .tv-hint { display: none; position: fixed; z-index: 50; right: 18px; bottom: 18px; gap: 14px; align-items: center; padding: 8px 14px; border-radius: 999px; background: color-mix(in srgb, var(--bg) 82%, transparent); border: 1px solid var(--border); color: var(--dim); font: 600 13px Inter, system-ui, sans-serif; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); pointer-events: none; opacity: .9; }
 .tv-hint b { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 6px; margin-right: 4px; background: var(--surface2, var(--surface)); color: var(--text); font-size: 12px; }
 html.tv .tabbar ~ .tv-hint { bottom: 96px; }
+/* never cover a sheet (song requests, song details) or a box you are typing in */
+html.tv body:has(.sheet.show) .tv-hint, html.tv body:has(.qr-big:not([hidden])) .tv-hint, html.tv body:has(input:focus, textarea:focus) .tv-hint { display: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html.tv .tile:focus-visible, html.tv .row:focus-visible, html.tv .chip:focus-visible, html.tv .tab:focus-visible, html.tv .room:focus-visible { transform: none; }
