@@ -1,0 +1,76 @@
+/* Jam Index polish: entrance animations, a small touch per room, and TV mode.
+   Loaded on the home page and in every room, after the page's own styles.
+   All motion is slow and soft, and turns off for people who ask for less motion. */
+
+/* ---------- entrance: tiles, rows and shelves rise in softly ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .fx-in { animation: fxRise .55s cubic-bezier(.2, .8, .2, 1) backwards; animation-delay: calc(var(--fx-i, 0) * 38ms); }
+  @keyframes fxRise { from { opacity: 0; transform: translateY(10px); } }
+  /* home page: the two bottom cards settle in after the room posters drop */
+  .bottom-row .card { animation: fxRise .6s cubic-bezier(.2, .8, .2, 1) .42s backwards; }
+  .bottom-row .card + .card { animation-delay: .5s; }
+  .res-room.fx-in { animation-duration: .45s; }
+
+  /* ---------- Rock: the poster sways a little, like it's taped to a wall ---------- */
+  [data-room="rock"] .brand h1 { transform-origin: 12% 80%; animation: fxSway 7s ease-in-out infinite; }
+  @keyframes fxSway { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(.6deg) translateY(-1px); } }
+  [data-room="rock"] .tile .art { transition: transform .45s cubic-bezier(.34, 1.4, .64, 1), box-shadow .3s; }
+  [data-room="rock"] .tile:hover .art, [data-room="rock"] .tile:focus-visible .art { transform: rotate(0deg) translateY(-3px); box-shadow: 6px 7px 0 var(--ink); }
+
+  /* ---------- Step: arcade marquee glow on the title and the active tab ---------- */
+  [data-room="step"] .brand h1 { animation: fxMarquee 3.6s ease-in-out infinite; }
+  @keyframes fxMarquee {
+    0%, 100% { text-shadow: 0 0 4px color-mix(in srgb, var(--accent) 55%, transparent), 0 0 12px color-mix(in srgb, var(--accent) 25%, transparent); }
+    50% { text-shadow: 0 0 6px color-mix(in srgb, var(--accent) 80%, transparent), 0 0 20px color-mix(in srgb, var(--accent) 45%, transparent); }
+  }
+  [data-room="step"] .tab.active { animation: fxMarqueeBox 3.6s ease-in-out infinite; }
+  @keyframes fxMarqueeBox { 0%, 100% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent), 0 0 10px color-mix(in srgb, var(--accent) 18%, transparent); } 50% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 70%, transparent), 0 0 18px color-mix(in srgb, var(--accent) 35%, transparent); } }
+  [data-theme="light"][data-room="step"] .brand h1 { animation-name: fxMarqueeLight; }
+  @keyframes fxMarqueeLight { 0%, 100% { text-shadow: 0 0 0 transparent; } 50% { text-shadow: 0 0 10px color-mix(in srgb, var(--accent) 30%, transparent); } }
+
+  /* ---------- Sing: a soft neon breath on the title and the search button ---------- */
+  [data-room="sing"] .brand h1 { animation: fxNeon 4.8s ease-in-out infinite; }
+  @keyframes fxNeon {
+    0%, 100% { text-shadow: 0 0 6px color-mix(in srgb, var(--accent) 30%, transparent); }
+    50% { text-shadow: 0 0 8px color-mix(in srgb, var(--accent) 70%, transparent), 0 0 22px color-mix(in srgb, var(--accent) 40%, transparent); }
+  }
+  [data-room="sing"] .filter-btn { animation: fxNeonBox 4.8s ease-in-out infinite; }
+  @keyframes fxNeonBox { 0%, 100% { box-shadow: 0 6px 18px color-mix(in srgb, var(--pink) 22%, transparent); } 50% { box-shadow: 0 6px 26px color-mix(in srgb, var(--pink) 48%, transparent); } }
+  [data-theme="light"][data-room="sing"] .brand h1 { animation-name: fxNeonLight; }
+  @keyframes fxNeonLight { 0%, 100% { text-shadow: 0 0 0 transparent; } 50% { text-shadow: 0 0 12px color-mix(in srgb, var(--accent) 28%, transparent); } }
+
+  /* a gentle "nothing that way" nudge when an arrow press has nowhere to go */
+  .fx-bump { animation: fxBump .32s ease-out; }
+  @keyframes fxBump { 25% { translate: var(--fx-bx, 0) var(--fx-by, 0); } }
+}
+
+/* ---------- focus rings (keyboard, remote and controller) ---------- */
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 12px; }
+.tile:focus-visible { outline: 0; }
+.tile:focus-visible .art { outline: 3px solid var(--accent); outline-offset: 3px; }
+.row:focus-visible { outline-offset: 2px; }
+.search:focus-within { outline: none; }
+.search input:focus-visible { outline: none; }
+.room:focus-visible { outline: 4px solid var(--accent); outline-offset: 5px; border-radius: 10px; }
+
+/* ---------- TV mode: big screen, arrow keys or a controller ---------- */
+html.tv :focus-visible { outline-width: 4px; outline-offset: 4px; }
+html.tv .tile:focus-visible .art { outline-width: 4px; outline-offset: 4px; }
+html.tv .tile:focus-visible, html.tv .row:focus-visible, html.tv .chip:focus-visible, html.tv .tab:focus-visible { transform: scale(1.04); transition: transform .25s cubic-bezier(.2, .8, .2, 1); }
+html.tv .room:focus-visible { transform: rotate(0deg) translateY(-4px) scale(1.03); }
+@media (min-width: 900px) {
+  html.tv body { zoom: 1.25; }
+}
+@media (min-width: 1700px) {
+  html.tv body { zoom: 1.5; }
+}
+html.tv .track { scroll-behavior: smooth; }
+html.tv .tv-hint { display: flex; }
+.tv-hint { display: none; position: fixed; z-index: 50; right: 18px; bottom: 18px; gap: 14px; align-items: center; padding: 8px 14px; border-radius: 999px; background: color-mix(in srgb, var(--bg) 82%, transparent); border: 1px solid var(--border); color: var(--dim); font: 600 13px Inter, system-ui, sans-serif; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); pointer-events: none; opacity: .9; }
+.tv-hint b { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 6px; margin-right: 4px; background: var(--surface2, var(--surface)); color: var(--text); font-size: 12px; }
+html.tv .tabbar ~ .tv-hint { bottom: 96px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html.tv .tile:focus-visible, html.tv .row:focus-visible, html.tv .chip:focus-visible, html.tv .tab:focus-visible, html.tv .room:focus-visible { transform: none; }
+}
