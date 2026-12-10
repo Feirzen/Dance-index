@@ -569,7 +569,7 @@
   function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
   $('#themeBtn').addEventListener('click', () => {
     const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = next; store.set('di-theme', next); try { localStorage.setItem('di-theme', next); } catch (e) {}
+    document.documentElement.dataset.theme = next; try { localStorage.setItem('di-theme', next); localStorage.setItem('jam-theme', JSON.stringify(next)); } catch (e) {}
     sfx.tap();
   });
   function paintSound() { const b = $('#soundBtn'); b.setAttribute('aria-pressed', soundOn); b.setAttribute('aria-label', soundOn ? 'Sound on' : 'Sound off'); }
@@ -582,8 +582,8 @@
   async function boot() {
     try {
       const [data, art] = await Promise.all([
-        fetch('data/songs.json?v=2').then((r) => r.json()),
-        fetch('data/art.json?v=2').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        fetch('../data/songs.json?v=2').then((r) => r.json()),
+        fetch('../data/art.json?v=2').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
       ART = art || {};
       GAMES = data.games.map((g, i) => ({ ...g, order: i }));
@@ -595,10 +595,14 @@
         BY_ID[s.id] = s;
       });
     } catch (e) {
-      $('#viewHome').innerHTML = '<div class="empty"><h3>Couldn\'t load the songs</h3><p>Check your connection and reload.</p></div>';
+      $('#viewHome').innerHTML = '<div class="empty"><h3>Couldn\'t load the songs</h3><p>Check your connection, then try again.</p><button class="btn primary small" id="retryLoad">Try again</button></div>';
+      $('#retryLoad').addEventListener('click', (ev) => { ev.target.disabled = true; ev.target.textContent = 'Loading…'; boot(); });
       return;
     }
     for (const id of [...favs]) if (!BY_ID[id]) favs.delete(id);
+    const rc = $('#roomCount'); if (rc) rc.textContent = SONGS.length.toLocaleString();
+    const q0 = new URLSearchParams(location.search).get('q');
+    if (q0) { query = q0; $('#q').value = q0; }
     render();
   }
   boot();
